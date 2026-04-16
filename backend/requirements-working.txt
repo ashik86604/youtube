@@ -1,0 +1,50 @@
+# Django & REST Framework
+Django==4.2.0
+djangorestframework==3.14.0
+django-cors-headers==4.0.0
+python-decouple==3.8
+
+# Database & ORM (Note: psycopg2 commented - will install separately)
+# psycopg2-binary==2.9.9
+dj-database-url==2.0.0
+
+# Authentication
+djangorestframework-simplejwt==5.2.2
+python-jose==3.3.0
+python-multipart==0.0.6
+
+# API & Serialization
+requests==2.31.0
+jsonschema==4.19.0
+
+# Caching & Background Tasks (optional for local dev)
+redis==4.5.5
+celery==5.3.0
+
+# Monitoring & Logging
+python-json-logger==2.0.7
+
+# Testing
+pytest==7.4.0
+pytest-django==4.5.2
+pytest-cov==4.1.0
+
+# Code Quality
+black==23.7.0
+flake8==6.0.0
+isort==5.12.0
+
+# Utilities
+django-filter==23.2
+python-slugify==8.0.1
+pytz==2023.3
+
+# Security
+cryptography==41.0.3
+whitenoise==6.5.0
+
+# Development
+django-debug-toolbar==4.1.0
+django-extensions==3.2.3
+python-dotenv==1.0.0
+# copilot --resume=d268a520-db8a-418b-b35a-2f0c7de7b57d
